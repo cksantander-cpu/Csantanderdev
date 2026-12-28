@@ -3,432 +3,208 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>César Santander · csantanderdev.cl</title>
-  <meta name="description" content="Portafolio de César Santander. Desarrollo Web Full-Stack, PWAs, Bases de Datos PostgreSQL (Supabase), Automatización e IA en Temuco, Chile." />
+  <title>César Santander | Full-Stack, Datos & Automatización</title>
+  <link rel="icon" type="image/png" href="1798481594150.png" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            bgdark: '#0b0f19',
-            carddark: '#111827',
-          }
-        }
-      }
-    }
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: 'Inter', sans-serif;
-      background-color: #0b0f19;
-      color: #f3f4f6;
+      background-color: #020617;
+      color: #f8fafc;
     }
     .glass {
-      background: rgba(17, 24, 39, 0.72);
+      background: rgba(15, 23, 42, 0.72);
       backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-    }
-    .gradient-text {
-      background: linear-gradient(90deg, #06b6d4 0%, #10b981 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .gradient-btn {
-      background: linear-gradient(90deg, #06b6d4 0%, #10b981 100%);
-    }
-    .glow-bg {
-      background: radial-gradient(circle at 50% 0%, rgba(6, 182, 212, 0.16), rgba(16, 185, 129, 0.05) 45%, transparent 75%);
+      border: 1px solid rgba(34, 211, 238, 0.14);
     }
   </style>
 </head>
-<body class="antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+<body class="font-sans antialiased selection:bg-cyan-500 selection:text-slate-950">
 
   <!-- Navbar -->
-  <header class="fixed top-0 inset-x-0 z-50 px-4 pt-4">
-    <nav class="max-w-6xl mx-auto glass rounded-2xl px-5 py-3 flex items-center justify-between shadow-lg shadow-black/30">
-      <a href="#inicio" class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl gradient-btn flex items-center justify-center font-extrabold text-slate-950 text-sm shadow-md shadow-cyan-500/20">
-          &lt;/&gt;
-        </div>
-        <span class="font-bold text-lg tracking-tight text-white">csantanderdev.cl</span>
+  <header class="fixed top-0 inset-x-0 z-50 glass">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-3 group">
+        <img src="1798481594150.png" alt="Logo csantanderdev.cl" class="w-9 h-9 object-contain transition-transform group-hover:scale-105" />
+        <span class="font-bold tracking-tight text-slate-100">
+          csantander<span class="text-cyan-400">dev</span><span class="text-emerald-400">.cl</span>
+        </span>
       </a>
-
-      <!-- Desktop links -->
-      <div class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
-        <a href="#proyectos" class="hover:text-cyan-400 transition">Proyectos</a>
-        <a href="#servicios" class="hover:text-cyan-400 transition">Qué hago</a>
-        <a href="#sobre-mi" class="hover:text-cyan-400 transition">Sobre mí</a>
-        <a href="#contacto" class="px-4 py-2 rounded-xl gradient-btn text-slate-950 font-semibold hover:opacity-90 transition">Conversemos</a>
-      </div>
-
-      <!-- Mobile menu button -->
-      <button id="menuBtn" aria-label="Abrir menú" class="md:hidden w-10 h-10 rounded-xl bg-slate-800/80 border border-white/10 flex items-center justify-center text-white">
-        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-        </svg>
-      </button>
-    </nav>
-
-    <!-- Mobile dropdown -->
-    <div id="mobileMenu" class="hidden md:hidden max-w-6xl mx-auto mt-2 glass rounded-2xl p-4 flex flex-col gap-3 text-sm font-medium text-slate-200 shadow-xl">
-      <a href="#proyectos" class="mobile-link py-2 px-3 rounded-lg hover:bg-white/5">Proyectos</a>
-      <a href="#servicios" class="mobile-link py-2 px-3 rounded-lg hover:bg-white/5">Qué hago</a>
-      <a href="#sobre-mi" class="mobile-link py-2 px-3 rounded-lg hover:bg-white/5">Sobre mí</a>
-      <a href="#contacto" class="mobile-link py-2 px-3 rounded-lg gradient-btn text-slate-950 font-semibold text-center">Conversemos</a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+        <a href="#proyectos" class="hover:text-cyan-400 transition-colors">Proyectos</a>
+        <a href="#servicios" class="hover:text-cyan-400 transition-colors">Servicios</a>
+        <a href="https://wa.me/55984012036" target="_blank" rel="noopener noreferrer"
+           class="px-4 py-2 rounded-lg bg-gradient-to-r from-cyan-500 to-emerald-500 text-slate-950 font-semibold hover:opacity-90 transition-opacity">
+          WhatsApp
+        </a>
+      </nav>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section id="inicio" class="relative min-h-screen flex items-center justify-center pt-28 pb-16 px-4 glow-bg overflow-hidden">
-    <div class="max-w-4xl mx-auto text-center">
-      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass text-xs sm:text-sm text-slate-300 mb-8">
-        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
-        Disponible para nuevos proyectos · Temuco, Chile
-      </div>
+  <!-- Hero con logo de fondo -->
+  <section id="inicio" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 pb-16 px-4">
+    <!-- Fondo con logo difuminado -->
+    <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none overflow-hidden">
+      <img src="1798481594150.png" alt=""
+           class="w-[520px] sm:w-[700px] opacity-15 blur-[1px] object-contain" />
+      <div class="absolute inset-0 bg-gradient-to-b from-slate-950/60 via-slate-950/40 to-slate-950"></div>
+    </div>
 
-      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight text-white mb-6">
-        Desarrollo Web Full-Stack, <span class="gradient-text">Datos &amp; Automatización</span>
+    <div class="relative z-10 max-w-3xl mx-auto text-center">
+      <span class="inline-block px-3 py-1 mb-5 text-xs font-medium rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-300">
+        Temuco, Chile · Remoto Global
+      </span>
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
+        Desarrollo Full-Stack, <br class="hidden sm:block" />
+        <span class="bg-gradient-to-r from-cyan-400 to-emerald-400 bg-clip-text text-transparent">
+          Datos & Automatización
+        </span>
       </h1>
-
-      <p class="text-base sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed mb-10">
-        Soy <strong class="text-white font-semibold">César Santander</strong>. Construyo PWAs reales, bases de datos PostgreSQL robustas, integraciones con IA y herramientas BI que optimizan negocios en <strong class="text-white font-semibold">Chile, México y Guatemala</strong>.
+      <p class="mt-6 text-lg text-slate-300 max-w-2xl mx-auto">
+        Soy <strong class="text-white">César Santander</strong>. Construyo aplicaciones web a medida, PWAs, bases de datos PostgreSQL y soluciones de monitoreo inteligente para negocios que necesitan claridad y control.
       </p>
-
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a href="#proyectos" class="w-full sm:w-auto px-8 py-4 rounded-2xl gradient-btn text-slate-950 font-bold text-base shadow-lg shadow-cyan-500/20 hover:opacity-95 transition flex items-center justify-center gap-2">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
-          </svg>
-          Ver Proyectos
+      <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#proyectos"
+           class="w-full sm:w-auto px-6 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-emerald-500 text-slate-950 font-bold hover:opacity-90 transition-opacity">
+          Ver proyectos
         </a>
-        <!-- REEMPLAZA 56900000000 POR TU NÚMERO REAL -->
-        <a href="https://wa.me/56984012036?text=Hola%20C%C3%A9sar,%20vi%20tu%20portafolio%20en%20csantanderdev.cl%20y%20me%20gustar%C3%ADa%20cotizar%20un%20proyecto." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-2xl glass text-white font-semibold text-base hover:bg-white/10 transition flex items-center justify-center gap-2">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-emerald-400" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 01-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 012.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.23-.17-.48-.29z"/>
-          </svg>
-          Contactar por WhatsApp
+        <a href="https://wa.me/55984012036" target="_blank" rel="noopener noreferrer"
+           class="w-full sm:w-auto px-6 py-3 rounded-xl glass text-slate-100 font-semibold hover:border-cyan-400/50 transition-colors">
+          Hablemos por WhatsApp
         </a>
       </div>
     </div>
   </section>
 
   <!-- Proyectos -->
-  <section id="proyectos" class="py-20 px-4">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center mb-12">
-        <span class="text-cyan-400 text-sm font-semibold uppercase tracking-widest">Portafolio</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Proyectos Reales en Producción</h2>
-        <p class="text-slate-400 mt-3 max-w-2xl mx-auto">
-          Sistemas diseñados desde cero para resolver problemas concretos: control de ventas, ligas deportivas, monitoreo de precios y flotas en tiempo real.
-        </p>
-      </div>
+  <section id="proyectos" class="py-20 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="text-center mb-14">
+      <h2 class="text-3xl sm:text-4xl font-bold text-white">Proyectos destacados</h2>
+      <p class="mt-3 text-slate-400">Aplicaciones en producción, arquitectura de datos y herramientas automatizadas.</p>
+    </div>
 
-      <!-- Filtros -->
-      <div id="filters" class="flex flex-wrap justify-center gap-2 mb-10">
-        <button data-filter="todos" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold gradient-btn text-slate-950 transition">Todos</button>
-        <button data-filter="pwa" class="filter-btn px-4 py-2 rounded-xl text-sm font-medium glass text-slate-300 hover:text-white transition">Apps &amp; PWAs</button>
-        <button data-filter="datos" class="filter-btn px-4 py-2 rounded-xl text-sm font-medium glass text-slate-300 hover:text-white transition">Datos &amp; BI</button>
-        <button data-filter="arquitectura" class="filter-btn px-4 py-2 rounded-xl text-sm font-medium glass text-slate-300 hover:text-white transition">Arquitectura &amp; SQL</button>
-        <button data-filter="diseno" class="filter-btn px-4 py-2 rounded-xl text-sm font-medium glass text-slate-300 hover:text-white transition">Diseño &amp; IA</button>
-      </div>
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <!-- PadelRank -->
+      <article class="glass rounded-2xl p-6 flex flex-col justify-between hover:border-cyan-400/40 transition-colors">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Web App · Supabase</span>
+          <h3 class="mt-2 text-xl font-bold text-white">Sepultureros (PadelRank)</h3>
+          <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+            Ranking de liga de pádel con historial de partidos, sincronización Excel/JSON, control de acceso por roles y votaciones comunitarias sobre PostgreSQL.
+          </p>
+        </div>
+        <div class="mt-5 flex flex-wrap gap-2 text-xs text-slate-400">
+          <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">PostgreSQL</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">Supabase</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">GitHub Pages</span>
+        </div>
+      </article>
 
-      <!-- Grid de proyectos -->
-      <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      <!-- PolZury -->
+      <article class="glass rounded-2xl p-6 flex flex-col justify-between hover:border-cyan-400/40 transition-colors">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">PWA · IA OCR</span>
+          <h3 class="mt-2 text-xl font-bold text-white">PolZury</h3>
+          <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+            Aplicación móvil instalable para gestión comercial en Mixco, Guatemala: catálogo, compras a proveedores, ventas diarias y lectura automática de facturas con IA.
+          </p>
+        </div>
+        <div class="mt-5 flex flex-wrap gap-2 text-xs text-slate-400">
+          <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">Android PWA</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">OCR IA</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">Supabase</span>
+        </div>
+      </article>
+
+      <!-- Mis Cuentas -->
+      <article class="glass rounded-2xl p-6 flex flex-col justify-between hover:border-cyan-400/40 transition-colors">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Finanzas · PWA</span>
+          <h3 class="mt-2 text-xl font-bold text-white">Mis Cuentas & Préstamos</h3>
+          <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+            PWA familiar para dividir gastos mensuales de cuentas básicas, tarjetas, mercadería y préstamos personales con trazabilidad en tiempo real.
+          </p>
+        </div>
+        <div class="mt-5 flex flex-wrap gap-2 text-xs text-slate-400">
+          <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">PostgreSQL</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">Mobile First</span>
+        </div>
+      </article>
+
+      <!-- FarmaRadar -->
+      <article class="glass rounded-2xl p-6 flex flex-col justify-between hover:border-cyan-400/40 transition-colors">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">BI · Scraping</span>
+          <h3 class="mt-2 text-xl font-bold text-white">FarmaRadar & Radar Pollo</h3>
+          <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+            Monitores automatizados de precios y disponibilidad de farmacias y retail avícola en Temuco y Padre Las Casas ejecutados con workers en GitHub Actions.
+          </p>
+        </div>
+        <div class="mt-5 flex flex-wrap gap-2 text-xs text-slate-400">
+          <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">Automatización</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">GitHub Actions</span>
+        </div>
+      </article>
+
+      <!-- Pewen -->
+      <article class="glass rounded-2xl p-6 flex flex-col justify-between hover:border-cyan-400/40 transition-colors">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Arquitectura · SQL</span>
+          <h3 class="mt-2 text-xl font-bold text-white">Pewen</h3>
+          <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+            Diseño de arquitectura relacional, reglas de cola y despacho por GPS para gestión de flotas de radiotaxi en Temuco y Padre Las Casas.
+          </p>
+        </div>
+        <div class="mt-5 flex flex-wrap gap-2 text-xs text-slate-400">
+          <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">Modelado SQL</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">GPS Dispatch</span>
+        </div>
+      </article>
+
+      <!-- Diseño e IA -->
+      <article class="glass rounded-2xl p-6 flex flex-col justify-between hover:border-cyan-400/40 transition-colors">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Creative · IA</span>
+          <h3 class="mt-2 text-xl font-bold text-white">Diseño & Contenido IA</h3>
+          <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+            Creación de logotipos, piezas promocionales para negocios locales, restauración fotográfica y clips audiovisuales apoyados en inteligencia artificial.
+          </p>
+        </div>
+        <div class="mt-5 flex flex-wrap gap-2 text-xs text-slate-400">
+          <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">Branding</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">IA Generativa</span>
+        </div>
+      </article>
     </div>
   </section>
 
-  <!-- Qué hago / Servicios -->
-  <section id="servicios" class="py-20 px-4 bg-slate-950/40">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center mb-12">
-        <span class="text-emerald-400 text-sm font-semibold uppercase tracking-widest">Servicios</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">¿En qué te puedo ayudar?</h2>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div class="glass rounded-2xl p-6">
-          <div class="w-12 h-12 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center mb-4">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
-            </svg>
-          </div>
-          <h3 class="text-xl font-bold text-white mb-2">Apps Web &amp; PWAs</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">
-            Aplicaciones rápidas, adaptadas a celular e instalables en Android sin pasar por la Play Store. Ideales para pymes, ligas, inventarios y control interno.
-          </p>
-        </div>
-
-        <div class="glass rounded-2xl p-6">
-          <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4" />
-            </svg>
-          </div>
-          <h3 class="text-xl font-bold text-white mb-2">Bases de Datos &amp; BI</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">
-            Modelado relacional en PostgreSQL (Supabase), SQL avanzado, migración de planillas Excel caóticas a sistemas ordenados y tableros para tomar decisiones.
-          </p>
-        </div>
-
-        <div class="glass rounded-2xl p-6">
-          <div class="w-12 h-12 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center mb-4">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
-            </svg>
-          </div>
-          <h3 class="text-xl font-bold text-white mb-2">Automatización &amp; IA</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">
-            Lectura automática de facturas (OCR con IA), monitoreo web de precios/stock con workers programados e integración de flujos que ahorran horas de trabajo manual.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Sobre mí -->
-  <section id="sobre-mi" class="py-20 px-4">
-    <div class="max-w-5xl mx-auto glass rounded-3xl p-8 sm:p-12">
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
-        <div class="md:col-span-2">
-          <span class="text-cyan-400 text-sm font-semibold uppercase tracking-widest">Sobre mí</span>
-          <h2 class="text-3xl font-extrabold text-white mt-2 mb-4">Tecnología sin humo, hecha para funcionar</h2>
-          <p class="text-slate-300 leading-relaxed mb-4">
-            Estudié Ingeniería en Informática y Seguridad de la Información en Santiago, y trabajé años en gestión de datos y producción para operaciones multinacionales en <strong class="text-white">Chile, México y Guatemala</strong> (IMS Health / IQVIA).
-          </p>
-          <p class="text-slate-400 leading-relaxed">
-            Hoy desde Temuco ayudo a pymes, equipos y emprendedores a dejar atrás el desorden de las planillas y los procesos manuales, construyendo herramientas web claras, rápidas y a medida.
-          </p>
-        </div>
-        <div class="flex flex-col gap-3">
-          <div class="p-4 rounded-2xl bg-slate-900/80 border border-white/5">
-            <div class="text-xs text-slate-400 uppercase">Stack principal</div>
-            <div class="text-sm font-semibold text-white mt-1">HTML / JS · Tailwind · Supabase · PostgreSQL · SQL</div>
-          </div>
-          <div class="p-4 rounded-2xl bg-slate-900/80 border border-white/5">
-            <div class="text-xs text-slate-400 uppercase">Despliegue &amp; Extra</div>
-            <div class="text-sm font-semibold text-white mt-1">GitHub Pages · Actions · PWABuilder · Gemini OCR</div>
-          </div>
-          <div class="p-4 rounded-2xl bg-slate-900/80 border border-white/5">
-            <div class="text-xs text-slate-400 uppercase">Base</div>
-            <div class="text-sm font-semibold text-white mt-1">Temuco, Chile · Remoto global</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contacto -->
-  <section id="contacto" class="py-20 px-4">
-    <div class="max-w-4xl mx-auto text-center">
-      <span class="text-emerald-400 text-sm font-semibold uppercase tracking-widest">Contacto</span>
-      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-4">¿Tienes una idea o un problema que ordenar?</h2>
-      <p class="text-slate-400 max-w-xl mx-auto mb-10">
-        Escríbeme directo por WhatsApp o correo y lo conversamos sin compromiso.
+  <!-- Servicios -->
+  <section id="servicios" class="py-16 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="glass rounded-3xl p-8 sm:p-12 text-center">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white">¿Necesitas una solución a medida?</h2>
+      <p class="mt-3 text-slate-300 max-w-xl mx-auto">
+        Desde una PWA para ordenar tu negocio hasta tableros de datos y automatizaciones que ahorran horas de planillas manuales.
       </p>
-
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
-        <!-- REEMPLAZA 56900000000 POR TU NÚMERO REAL -->
-        <a href="https://wa.me/56984012036?text=Hola%20C%C3%A9sar,%20vi%20tu%20p%C3%A1gina%20csantanderdev.cl%20y%20quiero%20conversar%20sobre%20un%20proyecto." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-2xl gradient-btn text-slate-950 font-bold text-base shadow-lg shadow-cyan-500/20 hover:opacity-95 transition">
-          Hablar por WhatsApp
+      <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+        <a href="https://wa.me/55984012036" target="_blank" rel="noopener noreferrer"
+           class="px-6 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-emerald-500 text-slate-950 font-bold hover:opacity-90 transition-opacity">
+          Escribir por WhatsApp
         </a>
-        <button id="copyEmailBtn" class="w-full sm:w-auto px-8 py-4 rounded-2xl glass text-white font-semibold text-base hover:bg-white/10 transition flex items-center justify-center gap-2">
-          <span>contacto@csantanderdev.cl</span>
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
-          </svg>
-        </button>
+        <a href="mailto:contacto@csantanderdev.cl"
+           class="px-6 py-3 rounded-xl border border-slate-700 text-slate-200 font-semibold hover:border-cyan-400 transition-colors">
+          contacto@csantanderdev.cl
+        </a>
       </div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="border-t border-white/10 py-8 px-4 text-center text-sm text-slate-500">
-    <p>© <span id="year"></span> César Santander · <span class="text-slate-300">csantanderdev.cl</span> · Temuco, Chile</p>
+  <footer class="py-10 px-4 border-t border-slate-900 text-center text-sm text-slate-500">
+    <div class="flex items-center justify-center gap-2 mb-2">
+      <img src="1798481594150.png" alt="Logo" class="w-5 h-5 object-contain opacity-80" />
+      <span class="text-slate-300 font-medium">csantanderdev.cl</span>
+    </div>
+    <p>© 2026 César Santander · Temuco, Chile.</p>
   </footer>
 
-  <!-- Modal de detalle de proyecto -->
-  <div id="projectModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="glass max-w-lg w-full rounded-3xl p-6 sm:p-8 relative shadow-2xl border border-white/15">
-      <button id="closeModal" aria-label="Cerrar" class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-slate-800 hover:bg-slate-700 text-white flex items-center justify-center">✕</button>
-      <span id="modalCategory" class="text-xs font-semibold uppercase tracking-widest text-cyan-400"></span>
-      <h3 id="modalTitle" class="text-2xl font-extrabold text-white mt-1 mb-3"></h3>
-      <p id="modalDesc" class="text-slate-300 text-sm leading-relaxed mb-5"></p>
-      <div class="mb-5">
-        <div class="text-xs uppercase tracking-wider text-slate-400 mb-2">Características clave</div>
-        <ul id="modalFeatures" class="space-y-2 text-sm text-slate-200 list-disc list-inside"></ul>
-      </div>
-      <div id="modalTags" class="flex flex-wrap gap-2"></div>
-    </div>
-  </div>
-
-  <!-- Toast notificación -->
-  <div id="toast" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-xl bg-emerald-500 text-slate-950 font-semibold text-sm shadow-xl">
-    ¡Correo copiado al portapapeles!
-  </div>
-
-  <script>
-    const projects = [
-      {
-        title: 'Sepultureros (PadelRank)',
-        category: 'pwa',
-        categoryLabel: 'App Web & SQL',
-        summary: 'Plataforma de ranking y gestión para liga de pádel con más de 40 jugadores e historial de partidos.',
-        description: 'Sistema web completo migrado a Supabase PostgreSQL con triggers automáticos para cálculo de puntos, control de roles, importación/exportación de Excel y JSON, y sistema de votación comunitaria.',
-        features: [
-          'Base de datos PostgreSQL en Supabase con triggers automáticos',
-          'Importación y exportación de planillas Excel / JSON',
-          'Control de acceso por roles (admin / jugador)',
-          'Votaciones y premios de temporada'
-        ],
-        tags: ['Supabase', 'PostgreSQL', 'HTML/JS', 'GitHub Pages']
-      },
-      {
-        title: 'PolZury ERP',
-        category: 'pwa',
-        categoryLabel: 'PWA & IA · Guatemala',
-        summary: 'ERP y app instalable en Android para catálogo, compras y ventas diarias de negocio en Mixco, Guatemala.',
-        description: 'Aplicación progresiva (PWA) empaquetada para Android con PWABuilder. Integra lectura automática de facturas mediante OCR con IA para agilizar el registro de compras e inventario.',
-        features: [
-          'Instalable en Android (APK/AAB vía PWABuilder)',
-          'Escaneo OCR de facturas con Gemini Vision API',
-          'Control de catálogo, proveedores y ventas diarias',
-          'Sincronización en la nube con Supabase'
-        ],
-        tags: ['PWA', 'Android', 'Supabase', 'OCR IA']
-      },
-      {
-        title: 'Mis Cuentas & Préstamos',
-        category: 'pwa',
-        categoryLabel: 'PWA Finanzas',
-        summary: 'App móvil para ordenar gastos compartidos, tarjetas de crédito y préstamos entre familiares.',
-        description: 'Herramienta pensada para uso diario desde el celular que elimina el enredo de las cuentas en papel o Excel, manteniendo un registro claro de abonos, cuotas y saldos pendientes.',
-        features: [
-          'Diseño mobile-first rápido y limpio',
-          'Registro de servicios básicos, tarjetas y préstamos',
-          'Cálculo automático de saldos y divisiones',
-          'Respaldo en PostgreSQL (Supabase)'
-        ],
-        tags: ['PWA', 'Supabase', 'Finanzas', 'Mobile-First']
-      },
-      {
-        title: 'FarmaRadar & Radar Pollo',
-        category: 'datos',
-        categoryLabel: 'Datos & BI',
-        summary: 'Automatización de scraping y monitoreo de precios/stock para inteligencia de negocios en La Araucanía.',
-        description: 'Workers automatizados orientados a recolectar datos de farmacias y precios minoristas en Temuco y Padre Las Casas para detectar oportunidades y variaciones del mercado.',
-        features: [
-          'Automatización de tareas con GitHub Actions',
-          'Monitoreo de stock y precios locales',
-          'Estructuración de datos lista para análisis BI'
-        ],
-        tags: ['GitHub Actions', 'Scraping', 'BI', 'Automatización']
-      },
-      {
-        title: 'Pewen (Despacho GPS)',
-        category: 'arquitectura',
-        categoryLabel: 'Arquitectura & SQL',
-        summary: 'Diseño de base de datos relacional y reglas de cola para sistema de radiotaxis en tiempo real.',
-        description: 'Arquitectura backend para gestión de flotas de radiotaxis en Temuco y Padre Las Casas, incluyendo colas FIFO, geocercas, reglas anti-abuso y cálculo de tarifas.',
-        features: [
-          'Modelado relacional SQL robusto',
-          'Lógica de colas FIFO y asignación por GPS',
-          'Geocercas y controles anti-abuso'
-        ],
-        tags: ['SQL', 'PostgreSQL', 'Arquitectura', 'GPS']
-      },
-      {
-        title: 'Identidad Visual & IA',
-        category: 'diseno',
-        categoryLabel: 'Diseño & IA',
-        summary: 'Logotipos, flyers promocionales, restauración fotográfica y contenido visual apoyado con IA.',
-        description: 'Apoyo visual para emprendimientos y proyectos propios: desde logotipos y material para redes sociales hasta restauración de fotografías antiguas manteniendo rasgos originales.',
-        features: [
-          'Diseño de logotipos y flyers promocionales',
-          'Restauración y mejora fotográfica con IA',
-          'Piezas gráficas para ligas y negocios locales'
-        ],
-        tags: ['Branding', 'Flyers', 'IA Generativa']
-      }
-    ];
-
-    const grid = document.getElementById('projectsGrid');
-    const modal = document.getElementById('projectModal');
-    const closeModal = document.getElementById('closeModal');
-
-    function renderProjects(filter = 'todos') {
-      const list = filter === 'todos' ? projects : projects.filter(p => p.category === filter);
-      grid.innerHTML = list.map((p, idx) => `
-        <article class="glass rounded-2xl p-6 flex flex-col justify-between hover:border-cyan-500/40 transition group">
-          <div>
-            <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">${p.categoryLabel}</span>
-            <h3 class="text-xl font-bold text-white mt-2 mb-2 group-hover:text-cyan-300 transition">${p.title}</h3>
-            <p class="text-slate-400 text-sm leading-relaxed mb-5">${p.summary}</p>
-          </div>
-          <div>
-            <div class="flex flex-wrap gap-2 mb-4">
-              ${p.tags.map(t => `<span class="text-xs px-2.5 py-1 rounded-lg bg-slate-800/90 text-slate-300 border border-white/5">${t}</span>`).join('')}
-            </div>
-            <button onclick="openProject('${p.title}')" class="text-sm font-semibold text-emerald-400 hover:text-emerald-300 transition inline-flex items-center gap-1">
-              Ver detalles →
-            </button>
-          </div>
-        </article>
-      `).join('');
-    }
-
-    function openProject(title) {
-      const p = projects.find(item => item.title === title);
-      if (!p) return;
-      document.getElementById('modalCategory').textContent = p.categoryLabel;
-      document.getElementById('modalTitle').textContent = p.title;
-      document.getElementById('modalDesc').textContent = p.description;
-      document.getElementById('modalFeatures').innerHTML = p.features.map(f => `<li>${f}</li>`).join('');
-      document.getElementById('modalTags').innerHTML = p.tags.map(t => `<span class="text-xs px-2.5 py-1 rounded-lg bg-slate-800 text-cyan-300 border border-cyan-500/20">${t}</span>`).join('');
-      modal.classList.remove('hidden');
-    }
-
-    closeModal.addEventListener('click', () => modal.classList.add('hidden'));
-    modal.addEventListener('click', (e) => {
-      if (e.target === modal) modal.classList.add('hidden');
-    });
-
-    // Filtros
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.filter-btn').forEach(b => {
-          b.className = 'filter-btn px-4 py-2 rounded-xl text-sm font-medium glass text-slate-300 hover:text-white transition';
-        });
-        btn.className = 'filter-btn px-4 py-2 rounded-xl text-sm font-semibold gradient-btn text-slate-950 transition';
-        renderProjects(btn.dataset.filter);
-      });
-    });
-
-    // Menú móvil
-    const menuBtn = document.getElementById('menuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
-    document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
-
-    // Copiar correo
-    const copyBtn = document.getElementById('copyEmailBtn');
-    const toast = document.getElementById('toast');
-    copyBtn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText('contacto@csantanderdev.cl');
-        toast.classList.remove('hidden');
-        setTimeout(() => toast.classList.add('hidden'), 2500);
-      } catch (e) {
-        alert('Copia este correo: contacto@csantanderdev.cl');
-      }
-    });
-
-    document.getElementById('year').textContent = new Date().getFullYear();
-    renderProjects();
-  </script>
 </body>
 </html>
