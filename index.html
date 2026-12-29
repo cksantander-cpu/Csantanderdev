@@ -474,7 +474,7 @@
     renderProjects();
   </script>
 
-  <!-- Contador de visitas y ubicación (Supabase + ipwho.is) -->
+  <!-- Contador de visitas, IP y ubicación (Supabase + ipwho.is) -->
   <script>
     (async function registrarVisita() {
       const SUPABASE_URL = 'https://hvatnhfayqxvscybgbgb.supabase.co';
@@ -490,6 +490,7 @@
         const esMovil = /Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
 
         const payload = {
+          ip: geo && geo.success ? geo.ip : null,
           pais: geo && geo.success ? geo.country : 'Desconocido',
           region: geo && geo.success ? geo.region : null,
           ciudad: geo && geo.success ? geo.city : null,
