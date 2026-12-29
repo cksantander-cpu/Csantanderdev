@@ -473,5 +473,49 @@
     document.getElementById('year').textContent = new Date().getFullYear();
     renderProjects();
   </script>
+
+  <!-- Contador de visitas y ubicación (Supabase + ipwho.is) -->
+  <script>
+    (async function registrarVisita() {
+      const SUPABASE_URL = 'https://hvatnhfayqxvscybgbgb.supabase.co';
+      const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_gwt43thYLY9oyzQZg8HAlw_88Ux5Ic_';
+
+      // Evita contar dos veces en la misma sesión si el usuario aprieta F5
+      if (sessionStorage.getItem('visita_registrada_csantander')) return;
+
+      try {
+        const geoRes = await fetch('https://ipwho.is/');
+        const geo = await geoRes.json();
+
+        const esMovil = /Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+
+        const payload = {
+          pais: geo && geo.success ? geo.country : 'Desconocido',
+          region: geo && geo.success ? geo.region : null,
+          ciudad: geo && geo.success ? geo.city : null,
+          proveedor_isp: geo && geo.success && geo.connection ? geo.connection.isp : null,
+          dispositivo: esMovil ? 'Móvil' : 'Escritorio',
+          ruta: window.location.pathname || '/'
+        };
+
+        const res = await fetch(`${SUPABASE_URL}/rest/v1/visitas_portafolio`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'apikey': SUPABASE_PUBLISHABLE_KEY,
+            'Authorization': `Bearer ${SUPABASE_PUBLISHABLE_KEY}`,
+            'Prefer': 'return=minimal'
+          },
+          body: JSON.stringify(payload)
+        });
+
+        if (res.ok) {
+          sessionStorage.setItem('visita_registrada_csantander', 'true');
+        }
+      } catch (err) {
+        // Silencioso para no afectar la experiencia del visitante
+      }
+    })();
+  </script>
 </body>
 </html>
