@@ -104,8 +104,12 @@
           Desarrollo Web Full-Stack, <span class="gradient-text">Datos &amp; Automatización</span>
         </h1>
 
-        <p class="text-base sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed mb-10">
+        <p class="text-base sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed mb-4">
           Soy <strong class="text-white font-semibold">César Santander</strong>. Construyo PWAs reales, bases de datos PostgreSQL robustas, integraciones con IA y herramientas BI que optimizan negocios en <strong class="text-white font-semibold">Chile, México y Guatemala</strong>.
+        </p>
+
+        <p class="text-xs sm:text-sm text-slate-400/90 max-w-xl mx-auto leading-relaxed mb-10">
+          💡 <span class="text-slate-300 font-medium">En simple:</span> Páginas completas, apps que instalas en el celu, datos seguros, tareas automáticas y números claros para decidir.
         </p>
 
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -133,6 +137,9 @@
           <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Proyectos Reales en Producción</h2>
           <p class="text-slate-400 mt-3 max-w-2xl mx-auto">
             Sistemas diseñados desde cero para resolver problemas concretos: control de ventas, ligas deportivas, monitoreo de precios y flotas en tiempo real.
+          </p>
+          <p class="text-xs text-slate-400/90 mt-2 max-w-xl mx-auto">
+            💡 <span class="text-slate-300 font-medium">En simple:</span> Cosas que ya están funcionando de verdad, no maquetas de adorno.
           </p>
         </div>
 
@@ -169,6 +176,9 @@
             <p class="text-slate-400 text-sm leading-relaxed">
               Aplicaciones rápidas, adaptadas a celular e instalables en Android sin pasar por la Play Store. Ideales para pymes, ligas, inventarios y control interno.
             </p>
+            <p class="text-xs text-slate-400/90 mt-3 pt-3 border-t border-white/5 leading-relaxed">
+              💡 <span class="text-slate-300 font-medium">En simple:</span> Páginas que se abren desde un ícono en tu celu como cualquier app, sin pagar tienda.
+            </p>
           </div>
 
           <div class="glass rounded-2xl p-6">
@@ -181,6 +191,9 @@
             <p class="text-slate-400 text-sm leading-relaxed">
               Modelado relacional en PostgreSQL (Supabase), SQL avanzado, migración de planillas Excel caóticas a sistemas ordenados y tableros para tomar decisiones.
             </p>
+            <p class="text-xs text-slate-400/90 mt-3 pt-3 border-t border-white/5 leading-relaxed">
+              💡 <span class="text-slate-300 font-medium">En simple:</span> Ordenar tu información pa' que no se pierda nada y veas tus números claros en un solo lugar.
+            </p>
           </div>
 
           <div class="glass rounded-2xl p-6">
@@ -192,6 +205,9 @@
             <h3 class="text-xl font-bold text-white mb-2">Automatización &amp; IA</h3>
             <p class="text-slate-400 text-sm leading-relaxed">
               Lectura automática de facturas (OCR con IA), monitoreo web de precios/stock con workers programados e integración de flujos que ahorran horas de trabajo manual.
+            </p>
+            <p class="text-xs text-slate-400/90 mt-3 pt-3 border-t border-white/5 leading-relaxed">
+              💡 <span class="text-slate-300 font-medium">En simple:</span> Sacar la foto a una boleta o revisar precios solo, pa' no perder tiempo digitando a mano.
             </p>
           </div>
         </div>
@@ -211,15 +227,20 @@
             <p class="text-slate-400 leading-relaxed">
               Hoy desde Temuco ayudo a pymes, equipos y emprendedores a dejar atrás el desorden de las planillas y los procesos manuales, construyendo herramientas web claras, rápidas y a medida.
             </p>
+            <p class="text-xs text-slate-400/90 mt-4 leading-relaxed">
+              💡 <span class="text-slate-300 font-medium">En simple:</span> Años manejando datos en empresas grandes, ahora puestos al servicio de tu negocio sin vueltas raras.
+            </p>
           </div>
           <div class="flex flex-col gap-3">
             <div class="p-4 rounded-2xl bg-slate-900/80 border border-white/5">
               <div class="text-xs text-slate-400 uppercase">Stack principal</div>
               <div class="text-sm font-semibold text-white mt-1">HTML / JS · Tailwind · Supabase · PostgreSQL · SQL</div>
+              <div class="text-[11px] text-slate-400 mt-1">Las herramientas pa' armar la web y guardar los datos.</div>
             </div>
             <div class="p-4 rounded-2xl bg-slate-900/80 border border-white/5">
               <div class="text-xs text-slate-400 uppercase">Despliegue &amp; Extra</div>
               <div class="text-sm font-semibold text-white mt-1">GitHub Pages · Actions · PWABuilder · Gemini OCR</div>
+              <div class="text-[11px] text-slate-400 mt-1">Dónde vive la página, automatizaciones y lectura de boletas.</div>
             </div>
             <div class="p-4 rounded-2xl bg-slate-900/80 border border-white/5">
               <div class="text-xs text-slate-400 uppercase">Base</div>
@@ -268,7 +289,8 @@
         <button id="closeModal" aria-label="Cerrar" class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-slate-800 hover:bg-slate-700 text-white flex items-center justify-center">✕</button>
         <span id="modalCategory" class="text-xs font-semibold uppercase tracking-widest text-cyan-400"></span>
         <h3 id="modalTitle" class="text-2xl font-extrabold text-white mt-1 mb-3"></h3>
-        <p id="modalDesc" class="text-slate-300 text-sm leading-relaxed mb-5"></p>
+        <p id="modalDesc" class="text-slate-300 text-sm leading-relaxed mb-3"></p>
+        <p id="modalSimple" class="text-xs text-slate-400/90 leading-relaxed mb-5 pb-4 border-b border-white/10"></p>
         <div class="mb-5">
           <div class="text-xs uppercase tracking-wider text-slate-400 mb-2">Características clave</div>
           <ul id="modalFeatures" class="space-y-2 text-sm text-slate-200 list-disc list-inside"></ul>
@@ -291,6 +313,7 @@
         category: 'pwa',
         categoryLabel: 'App Web & SQL',
         summary: 'Plataforma de ranking y gestión para liga de pádel con más de 40 jugadores e historial de partidos.',
+        simple: 'La tabla de posiciones del grupo, pero automática y en una app.',
         description: 'Sistema web completo migrado a Supabase PostgreSQL con triggers automáticos para cálculo de puntos, control de roles, importación/exportación de Excel y JSON, y sistema de votación comunitaria.',
         features: [
           'Base de datos PostgreSQL en Supabase con triggers automáticos',
@@ -305,6 +328,7 @@
         category: 'pwa',
         categoryLabel: 'PWA & IA · Guatemala',
         summary: 'ERP y app instalable en Android para catálogo, compras y ventas diarias de negocio en Mixco, Guatemala.',
+        simple: 'El cuaderno de ventas y bodega en el celu, y lee las boletas con foto.',
         description: 'Aplicación progresiva (PWA) empaquetada para Android con PWABuilder. Integra lectura automática de facturas mediante OCR con IA para agilizar el registro de compras e inventario.',
         features: [
           'Instalable en Android (APK/AAB vía PWABuilder)',
@@ -319,6 +343,7 @@
         category: 'pwa',
         categoryLabel: 'PWA Finanzas',
         summary: 'App móvil para ordenar gastos compartidos, tarjetas de crédito y préstamos entre familiares.',
+        simple: 'Pa\' saber quién pagó qué y cuánto te deben, sin enredos de Excel.',
         description: 'Herramienta pensada para uso diario desde el celular que elimina el enredo de las cuentas en papel o Excel, manteniendo un registro claro de abonos, cuotas y saldos pendientes.',
         features: [
           'Diseño mobile-first rápido y limpio',
@@ -333,6 +358,7 @@
         category: 'datos',
         categoryLabel: 'Datos & BI',
         summary: 'Automatización de scraping y monitoreo de precios/stock para inteligencia de negocios en La Araucanía.',
+        simple: 'Revisa precios y stock solo por internet pa\' que no tengai que buscar uno por uno.',
         description: 'Workers automatizados orientados a recolectar datos de farmacias y precios minoristas en Temuco y Padre Las Casas para detectar oportunidades y variaciones del mercado.',
         features: [
           'Automatización de tareas con GitHub Actions',
@@ -346,6 +372,7 @@
         category: 'arquitectura',
         categoryLabel: 'Arquitectura & SQL',
         summary: 'Diseño de base de datos relacional y reglas de cola para sistema de radiotaxis en tiempo real.',
+        simple: 'El cerebro que ordena turnos y rutas de los taxis en el mapa.',
         description: 'Arquitectura backend para gestión de flotas de radiotaxis en Temuco y Padre Las Casas, incluyendo colas FIFO, geocercas, reglas anti-abuso y cálculo de tarifas.',
         features: [
           'Modelado relacional SQL robusto',
@@ -359,6 +386,7 @@
         category: 'diseno',
         categoryLabel: 'Diseño & IA',
         summary: 'Logotipos, flyers promocionales, restauración fotográfica y contenido visual apoyado con IA.',
+        simple: 'Logos, afiches y arreglar fotos viejas pa\' que tu marca se vea profesional.',
         description: 'Apoyo visual para emprendimientos y proyectos propios: desde logotipos y material para redes sociales hasta restauración de fotografías antiguas manteniendo rasgos originales.',
         features: [
           'Diseño de logotipos y flyers promocionales',
@@ -375,12 +403,13 @@
 
     function renderProjects(filter = 'todos') {
       const list = filter === 'todos' ? projects : projects.filter(p => p.category === filter);
-      grid.innerHTML = list.map((p, idx) => `
+      grid.innerHTML = list.map((p) => `
         <article class="glass rounded-2xl p-6 flex flex-col justify-between hover:border-cyan-500/40 transition group">
           <div>
             <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">${p.categoryLabel}</span>
             <h3 class="text-xl font-bold text-white mt-2 mb-2 group-hover:text-cyan-300 transition">${p.title}</h3>
-            <p class="text-slate-400 text-sm leading-relaxed mb-5">${p.summary}</p>
+            <p class="text-slate-400 text-sm leading-relaxed mb-3">${p.summary}</p>
+            <p class="text-xs text-slate-400/90 leading-relaxed mb-5">💡 <span class="text-slate-300 font-medium">En simple:</span> ${p.simple}</p>
           </div>
           <div>
             <div class="flex flex-wrap gap-2 mb-4">
@@ -400,6 +429,7 @@
       document.getElementById('modalCategory').textContent = p.categoryLabel;
       document.getElementById('modalTitle').textContent = p.title;
       document.getElementById('modalDesc').textContent = p.description;
+      document.getElementById('modalSimple').innerHTML = `💡 <span class="text-slate-300 font-medium">En simple:</span> ${p.simple}`;
       document.getElementById('modalFeatures').innerHTML = p.features.map(f => `<li>${f}</li>`).join('');
       document.getElementById('modalTags').innerHTML = p.tags.map(t => `<span class="text-xs px-2.5 py-1 rounded-lg bg-slate-800 text-cyan-300 border border-cyan-500/20">${t}</span>`).join('');
       modal.classList.remove('hidden');
